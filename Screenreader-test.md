@@ -1,1 +1,1 @@
-hai
+Bij de screenreader test kwam ik erachter dat de screenreader alle koppelingen voorleest als "koppeling" en niet de naam van die koppeling. Hier zou een persoon die een screenreader nodig heeft niks aan hebben. Ook leest het de menu's op als "menu".
