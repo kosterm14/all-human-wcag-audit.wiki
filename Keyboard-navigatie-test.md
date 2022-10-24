@@ -1,1 +1,1 @@
-hoi
+Ik kwam na de keyboard navigatie test erachter dat de [vomar website](https://www.vomar.nl/) niet visueel aangeeft dat je van element wisselt als je op de tab knop drukt. Dit kan gedaan worden met een border
