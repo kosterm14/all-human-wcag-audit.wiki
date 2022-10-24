@@ -2,7 +2,7 @@
 
 [Keyboard navigatie](https://github.com/kosterm14/all-human-wcag-audit/wiki/Keyboard-navigatie-test)
 
-[Screenreader]
+[Screenreader](https://github.com/kosterm14/all-human-wcag-audit/wiki/Screenreader-test/_edit)
 
 [Interactive elements]
 
