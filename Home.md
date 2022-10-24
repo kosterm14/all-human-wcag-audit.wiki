@@ -1,1 +1,5 @@
-index enzo
+[Lighthouse]
+[Keyboard navigatie]
+[Screenreader]
+[Interactive elements]
+[Headings and landmarks]
