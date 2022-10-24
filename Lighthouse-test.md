@@ -1,5 +1,5 @@
 ## Lighthouse test 
-Ik heb de [Vomar](https://www.vomar.nl/) gekozen om mijn lighthouse accessibility test te doen.
+Ik deed de lighthouse accessibility test
 
 ![image](https://user-images.githubusercontent.com/61830362/197492849-2d200ee2-fba5-495d-b2dc-ca9ce622e215.png)
 
