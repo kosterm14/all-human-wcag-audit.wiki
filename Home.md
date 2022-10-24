@@ -6,4 +6,4 @@
 
 [Interactive elements](https://github.com/kosterm14/all-human-wcag-audit/wiki/Interactive-element-test)
 
-[Headings and landmarks]
+[Headings and landmarks](https://github.com/kosterm14/all-human-wcag-audit/wiki/Headings-and-landmarks-test)
