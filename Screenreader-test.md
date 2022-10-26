@@ -1,1 +1,1 @@
-Bij de screenreader test kwam ik erachter dat de screenreader alle koppelingen voorleest als "koppeling" en niet de naam van die koppeling. Hier zou een persoon die een screenreader nodig heeft niks aan hebben. Ook leest het de menu's op als "menu".
+Bij de screenreader test kwam ik erachter dat de screenreader borders niet om de elementen heen zaten. Hier zou een persoon die een screenreader nodig heeft moeite mee hebben omdat je zo niet goed ziet waar je bent. Ook leest het de menu's op als "menu" en de afbeeldingen worden niet voorgelezen.
