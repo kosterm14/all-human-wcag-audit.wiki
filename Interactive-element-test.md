@@ -1,1 +1,1 @@
-hoi
+Ik merkte in mijn interactive element test dat er niet duidelijk is wat klikbaar is op de website. Links en buttons lijken gewoon op normale tekst en er word niet goed onderscheid gemaakt. Dit kan voorkomen worden door een :hover te zetten op de elementen of er een visuele knop om te zetten.
